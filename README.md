@@ -165,34 +165,37 @@ plt.show()
 ## OUTPUT
 
 ### Original Image
-<img width="610" height="373" alt="image" src="https://github.com/user-attachments/assets/c739bec4-3375-4548-add8-5a7e756bea09" />
+<img width="558" height="347" alt="image" src="https://github.com/user-attachments/assets/114499d9-7134-4688-891c-f75f28008982" />
+
 
 
 
 
 ### Segmented ROI
+<img width="516" height="317" alt="image" src="https://github.com/user-attachments/assets/9a384dfc-a184-4544-9b6e-75c701af71fb" />
 
-<img width="555" height="340" alt="image" src="https://github.com/user-attachments/assets/3cdfeaa5-0cca-4dba-b051-a33b43484d7c" />
 
 
 ### Original Image
-<img width="556" height="337" alt="image" src="https://github.com/user-attachments/assets/ec1dbfe7-9e59-4fc2-8e64-289c8e23f342" />
+<img width="517" height="317" alt="image" src="https://github.com/user-attachments/assets/ffc01a56-6801-4f19-a828-9bcce6b0ad18" />
+
 
 
 ### Canny Edge Detection
+<img width="521" height="320" alt="image" src="https://github.com/user-attachments/assets/4af8db55-c741-48ad-b32b-198bae00400f" />
 
-<img width="602" height="378" alt="image" src="https://github.com/user-attachments/assets/de9f6892-4cde-4beb-bbfb-20bc5ce9d49e" />
 
 
 
 ### Handwriting Detection
-<img width="597" height="368" alt="image" src="https://github.com/user-attachments/assets/9faa239c-e74e-4a5b-ab56-48bfd5cb5c6e" />
+<img width="497" height="313" alt="image" src="https://github.com/user-attachments/assets/b1465875-6e22-4d7f-b1cd-b2613e51720a" />
+
 
 
 
 ### Object Detection with MobileNet-SSD
+<img width="497" height="311" alt="image" src="https://github.com/user-attachments/assets/370063db-0087-4956-b5c6-09e803afb670" />
 
-<img width="555" height="347" alt="image" src="https://github.com/user-attachments/assets/a832bdf7-c72d-4cbb-b42a-0bb96af1cc89" />
 
 
 
